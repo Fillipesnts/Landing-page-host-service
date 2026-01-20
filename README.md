@@ -28,3 +28,9 @@ Este projeto foi desenvolvido com o objetivo de praticar:
   - Media Queries
   - Layout responsivo
 - **Font Awesome** (ícones)
+
+---
+
+# Deploy do Projeto
+
+- https://fillipesnts.github.io/Landing-page-host-service/
